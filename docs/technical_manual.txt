@@ -1,0 +1,35 @@
+ABC Technologies India Pvt. Ltd.
+Technical Support Manual
+
+Common Technical Issues:
+
+1. Login Problems
+- Verify username and password.
+- Clear browser cache.
+- Reset password if necessary.
+- Try using Google Chrome or Microsoft Edge.
+
+2. Application Crash During File Upload
+Possible solutions:
+- Check internet connectivity.
+- Ensure uploaded file size is below 100 MB.
+- Clear application cache.
+- Restart the application.
+- Update to the latest software version.
+
+3. Installation Issues
+- Verify minimum system requirements.
+- Disable antivirus temporarily.
+- Run installer as administrator.
+
+4. Configuration Issues
+- Reconfigure API keys.
+- Restart server services.
+- Validate database connection settings.
+
+5. Performance Issues
+- Clear temporary files.
+- Upgrade RAM to at least 8 GB.
+- Check network latency.
+
+For unresolved issues, escalate to Level-2 Technical Support.

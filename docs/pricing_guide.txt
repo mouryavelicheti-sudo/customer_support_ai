@@ -1,0 +1,40 @@
+ABC Technologies India Pvt. Ltd.
+Cloud Business Management Software Pricing Guide
+
+Our software is available in three subscription plans:
+
+1. Starter Plan
+   Price: ₹999 per month
+   Features:
+   - Up to 5 users
+   - Basic analytics dashboard
+   - Email support
+   - 10 GB cloud storage
+
+2. Professional Plan
+   Price: ₹2,999 per month
+   Features:
+   - Up to 50 users
+   - Advanced analytics
+   - Priority customer support
+   - API access
+   - 100 GB cloud storage
+
+3. Enterprise Plan
+   Price: Custom pricing
+   Features:
+   - Unlimited users
+   - Dedicated account manager
+   - Advanced security features
+   - Custom integrations
+   - Unlimited cloud storage
+   - 24/7 technical support
+
+Payment options:
+- UPI
+- Credit Card
+- Debit Card
+- Net Banking
+- Corporate Invoice
+
+GST of 18% is applicable on all subscriptions.
